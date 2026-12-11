@@ -1,6 +1,6 @@
 {
-  "name": "Mingkwan Smart Scale",
-  "short_name": "KHW",
+  "name": "ScaleBill",
+  "short_name": "ScaleBill",
   "description": "ระบบรับซื้อของเก่า",
   "start_url": "./",
   "scope": "./",
