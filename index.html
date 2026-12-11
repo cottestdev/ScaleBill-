@@ -43,7 +43,7 @@ td.n,th.n{text-align:right}.tot{font-size:26px;font-weight:800;color:var(--p);te
 .wd3{display:grid;grid-template-columns:230px 1fr 250px;gap:14px}@media(max-width:800px){.wd3{grid-template-columns:1fr}}
 .res{background:var(--bg);border-radius:10px;padding:10px;margin-top:8px}.res b{font-size:22px}
 button{white-space:nowrap;line-height:1.4;min-height:40px}.ic{min-height:36px}
-.khw{font:900 34px/1 "Prompt",system-ui,sans-serif;letter-spacing:2px;color:#fff}.khw i{font-style:normal;color:#22c55e}
+.khw{font:900 34px/1 "Prompt",system-ui,sans-serif;letter-spacing:2px;color:#fff} แทนด้วย .khw{font:900 26px/1 "Prompt",system-ui,sans-serif;letter-spacing:1px;color:#fff}
 #who{word-break:break-all}.brand small{display:block;margin-top:2px}
 #login{background:var(--nv)!important;color:#fff}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:18px}@media(max-width:800px){.tiles{grid-template-columns:1fr}}
 .tile{background:#fff;color:#1d2733;border:0;border-radius:16px;padding:26px 16px;text-align:center;width:100%;white-space:normal}
@@ -91,11 +91,11 @@ nav.open{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-content:start}
 @media(max-width:600px){#mk-img-viewer{padding:58px 8px 12px}#mk-img-viewer img{max-width:98vw;max-height:calc(100vh - 86px)}#mk-img-viewer .mkiv-caption{font-size:12px;top:22px}}
 </style></head><body>
 
-<header><div class="brand"><div><div class="khw"><i>KH</i>W</div><small id="shopn">Mingkwan Smart Scale</small></div><button id="mb" onclick="$('nav').classList.toggle('open')" aria-label="เมนู">☰ เมนู</button><button id="lo2" onclick="chPw()" aria-label="เปลี่ยนรหัสผ่าน">🔑</button><button id="lo" onclick="logout()">ออก</button></div><div id="who"></div>
+<header><div class="brand"><div><div class="khw"><i>Scale</i>Bill</div><small id="shopn">ScaleBill</small></div><button id="mb" onclick="$('nav').classList.toggle('open')" aria-label="เมนู">☰ เมนู</button><button id="lo2" onclick="chPw()" aria-label="เปลี่ยนรหัสผ่าน">🔑</button><button id="lo" onclick="logout()">ออก</button></div><div id="who"></div>
 <nav id="nav"><div class="ng" data-g="front">หน้าร้าน</div><button data-t="weigh" class="on">⚖ ชั่ง/รับซื้อ</button><button data-t="truck">🚚 ชั่งรถ (กิโลใหญ่)</button><button data-t="dash">🏠 แดชบอร์ด</button><button data-t="mine">📋 สถานะบิลของฉัน</button><div class="ng" data-g="back">หลังบ้าน</div><button data-t="admin">💰 จ่ายเงิน/อนุมัติ <span id="bg"></span></button><button data-t="hist">🧾 ประวัติ/ยกเลิก</button><button data-t="staff">👥 งานรายพนักงาน</button><button data-t="audit">🔍 ตรวจสอบรูป</button><button data-t="stock">📦 สต็อก</button><button data-t="rep">📊 รายงาน</button><button data-t="prod">🏷 สินค้า/ราคา</button><button data-t="set">⚙ ผู้ใช้/ตั้งค่า</button></nav>
 <button class="dsk dsk-b" onclick="chPw()">🔑 เปลี่ยนรหัสผ่าน</button><button class="dsk dsk-r" onclick="logout()">ออกจากระบบ</button></header>
 <div id="login" style="position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;overflow:auto;padding:16px"><div style="width:min(980px,100%)">
- <div style="text-align:center"><div class="khw" style="font-size:56px"><i>KH</i>W</div><div style="opacity:.85;margin-top:4px">Mingkwan Smart Scale · ระบบรับซื้อ</div></div>
+ <div style="text-align:center"><div class="khw" style="font-size:56px"><i>Scale</i>Bill</div><div style="opacity:.85;margin-top:4px">ScaleBill · ระบบรับซื้อ</div></div>
  <div id="lpre" style="text-align:center;margin-top:10px;color:#ffffffb0"></div>
  <div id="l1" class="tiles"><button class="tile" onclick="pickRole('clerk')"><div class="ci" style="background:#2563eb"><svg width="46" height="46" viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8z"/></svg></div><b>พนักงานชั่ง</b><span>ชั่ง/บันทึกการรับซื้อ · ติดตามสถานะบิลของตัวเอง</span></button>
   <button class="tile" onclick="pickRole('cashier')"><div class="ci" style="background:#f59e0b;font-size:44px">💰</div><b>ผู้จ่ายเงิน/บัญชี</b><span>จ่ายเงิน · ประวัติ · สต็อก · รายงาน</span></button>
